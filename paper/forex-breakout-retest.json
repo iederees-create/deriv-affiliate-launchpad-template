@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-11-29T23:59:40.917Z",
+  "lastRunAt": "2026-11-30T07:58:30.040Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,26 +17,15 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1795809600,
+      "lastProcessed": 1796018400,
       "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1795788000,
-        "entryTime": 1795791600,
-        "entry": 1.09492,
-        "sl": 1.09605,
-        "tp": 1.09266,
-        "risk": 0.00113,
-        "timeExitHour": null,
-        "entryDay": 20784,
-        "tag": "retest-hold-down"
-      },
+      "open": null,
       "ctx": {
         "lastBreakoutTime": 1795784400
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1795809600,
+      "lastProcessed": 1796018400,
       "pending": null,
       "open": null,
       "ctx": {
@@ -44,7 +33,7 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1795809600,
+      "lastProcessed": 1796018400,
       "pending": null,
       "open": null,
       "ctx": {
@@ -1181,18 +1170,33 @@
       "exit": 159.42998,
       "exitReason": "sl",
       "r": -1.101
+    },
+    {
+      "id": 76,
+      "symbol": "frxEURUSD",
+      "side": "sell",
+      "tag": "retest-hold-down",
+      "signalTime": 1795788000,
+      "entryTime": 1795791600,
+      "entry": 1.09492,
+      "sl": 1.09605,
+      "tp": 1.09266,
+      "exitTime": 1795996800,
+      "exit": 1.09272,
+      "exitReason": "tp",
+      "r": 1.947
     }
   ],
   "stats": {
-    "trades": 75,
-    "wins": 28,
+    "trades": 76,
+    "wins": 29,
     "losses": 47,
-    "winRate": 37.3,
-    "avgWinR": 1.955,
+    "winRate": 38.2,
+    "avgWinR": 1.954,
     "avgLossR": -1.047,
-    "expectancyR": 0.074,
-    "profitFactor": 1.11,
-    "totalR": 5.53,
+    "expectancyR": 0.098,
+    "profitFactor": 1.15,
+    "totalR": 7.48,
     "maxDrawdownR": 10.47,
     "longestLosingStreak": 10
   }
