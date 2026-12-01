@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-11-30T21:16:03.167Z",
+  "lastRunAt": "2026-12-01T10:44:03.684Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,34 +17,29 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796068800,
-      "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1796050800,
-        "entryTime": 1796054400,
-        "entry": 1.08788,
-        "sl": 1.08974,
-        "tp": 1.08416,
-        "risk": 0.00186,
-        "timeExitHour": null,
-        "entryDay": 20787,
-        "tag": "retest-hold-down"
-      },
-      "ctx": {
-        "lastBreakoutTime": 1796047200
-      }
-    },
-    "frxGBPUSD": {
-      "lastProcessed": 1796068800,
+      "lastProcessed": 1796115600,
       "pending": null,
       "open": null,
       "ctx": {
         "lastBreakoutTime": 1796047200
       }
     },
+    "frxGBPUSD": {
+      "lastProcessed": 1796115600,
+      "pending": {
+        "side": "buy",
+        "slLevel": 1.3066770448605785,
+        "rr": 2,
+        "tag": "retest-hold-up",
+        "signalTime": 1796115600
+      },
+      "open": null,
+      "ctx": {
+        "lastBreakoutTime": 1796112000
+      }
+    },
     "frxUSDJPY": {
-      "lastProcessed": 1796068800,
+      "lastProcessed": 1796115600,
       "pending": null,
       "open": null,
       "ctx": {
@@ -1241,18 +1236,33 @@
       "exit": 1.30431,
       "exitReason": "sl",
       "r": -1.067
+    },
+    {
+      "id": 80,
+      "symbol": "frxEURUSD",
+      "side": "sell",
+      "tag": "retest-hold-down",
+      "signalTime": 1796050800,
+      "entryTime": 1796054400,
+      "entry": 1.08788,
+      "sl": 1.08974,
+      "tp": 1.08416,
+      "exitTime": 1796108400,
+      "exit": 1.0898,
+      "exitReason": "sl",
+      "r": -1.032
     }
   ],
   "stats": {
-    "trades": 79,
+    "trades": 80,
     "wins": 31,
-    "losses": 48,
-    "winRate": 39.2,
+    "losses": 49,
+    "winRate": 38.8,
     "avgWinR": 1.953,
     "avgLossR": -1.047,
-    "expectancyR": 0.13,
-    "profitFactor": 1.2,
-    "totalR": 10.29,
+    "expectancyR": 0.116,
+    "profitFactor": 1.18,
+    "totalR": 9.26,
     "maxDrawdownR": 10.47,
     "longestLosingStreak": 10
   }
