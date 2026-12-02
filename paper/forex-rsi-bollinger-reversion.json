@@ -4,7 +4,7 @@
   "name": "Forex RSI/Bollinger Reversion",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-01T10:44:03.684Z",
+  "lastRunAt": "2026-12-02T08:50:26.855Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,19 +17,19 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796115600,
+      "lastProcessed": 1796194800,
       "pending": null,
       "open": null,
       "ctx": {}
     },
     "frxGBPUSD": {
-      "lastProcessed": 1796115600,
+      "lastProcessed": 1796194800,
       "pending": null,
       "open": null,
       "ctx": {}
     },
     "frxUSDJPY": {
-      "lastProcessed": 1796115600,
+      "lastProcessed": 1796194800,
       "pending": null,
       "open": null,
       "ctx": {}
@@ -264,19 +264,49 @@
       "exit": 1.09504,
       "exitReason": "tp",
       "r": 1.635
+    },
+    {
+      "id": 16,
+      "symbol": "frxUSDJPY",
+      "side": "sell",
+      "tag": "upper-band-overbought",
+      "signalTime": 1796137200,
+      "entryTime": 1796140800,
+      "entry": 160.263,
+      "sl": 160.47285,
+      "tp": 159.7721,
+      "exitTime": 1796140800,
+      "exit": 160.48085,
+      "exitReason": "sl",
+      "r": -1.038
+    },
+    {
+      "id": 17,
+      "symbol": "frxUSDJPY",
+      "side": "sell",
+      "tag": "upper-band-overbought",
+      "signalTime": 1796140800,
+      "entryTime": 1796144400,
+      "entry": 160.462,
+      "sl": 160.67947,
+      "tp": 159.8159,
+      "exitTime": 1796148000,
+      "exit": 160.68747,
+      "exitReason": "sl",
+      "r": -1.037
     }
   ],
   "stats": {
-    "trades": 15,
+    "trades": 17,
     "wins": 2,
-    "losses": 13,
-    "winRate": 13.3,
+    "losses": 15,
+    "winRate": 11.8,
     "avgWinR": 2.11,
     "avgLossR": -1.037,
-    "expectancyR": -0.617,
-    "profitFactor": 0.31,
-    "totalR": -9.26,
-    "maxDrawdownR": 10.89,
+    "expectancyR": -0.667,
+    "profitFactor": 0.27,
+    "totalR": -11.33,
+    "maxDrawdownR": 11.33,
     "longestLosingStreak": 8
   }
 }

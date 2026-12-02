@@ -4,7 +4,7 @@
   "name": "Gold H1 Trend",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-01T10:44:03.684Z",
+  "lastRunAt": "2026-12-02T08:50:26.855Z",
   "assumptions": {
     "spread": {
       "frxXAUUSD": 0.35
@@ -15,9 +15,20 @@
   },
   "symbols": {
     "frxXAUUSD": {
-      "lastProcessed": 1796115600,
+      "lastProcessed": 1796194800,
       "pending": null,
-      "open": null,
+      "open": {
+        "side": "sell",
+        "signalTime": 1796148000,
+        "entryTime": 1796151600,
+        "entry": 3608.275,
+        "sl": 3648.92409,
+        "tp": 3526.97681,
+        "risk": 40.64909,
+        "timeExitHour": null,
+        "entryDay": 20788,
+        "tag": "ema-cross-down"
+      },
       "ctx": {}
     }
   },
