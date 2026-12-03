@@ -4,7 +4,7 @@
   "name": "Gold H1 Trend",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-02T08:50:26.855Z",
+  "lastRunAt": "2026-12-03T11:21:08.237Z",
   "assumptions": {
     "spread": {
       "frxXAUUSD": 0.35
@@ -15,20 +15,9 @@
   },
   "symbols": {
     "frxXAUUSD": {
-      "lastProcessed": 1796194800,
+      "lastProcessed": 1796292000,
       "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1796148000,
-        "entryTime": 1796151600,
-        "entry": 3608.275,
-        "sl": 3648.92409,
-        "tp": 3526.97681,
-        "risk": 40.64909,
-        "timeExitHour": null,
-        "entryDay": 20788,
-        "tag": "ema-cross-down"
-      },
+      "open": null,
       "ctx": {}
     }
   },
@@ -126,19 +115,49 @@
       "exit": 3536.46918,
       "exitReason": "tp",
       "r": 1.996
+    },
+    {
+      "id": 7,
+      "symbol": "frxXAUUSD",
+      "side": "sell",
+      "tag": "ema-cross-down",
+      "signalTime": 1796148000,
+      "entryTime": 1796151600,
+      "entry": 3608.275,
+      "sl": 3648.92409,
+      "tp": 3526.97681,
+      "exitTime": 1796216400,
+      "exit": 3649.09909,
+      "exitReason": "sl",
+      "r": -1.004
+    },
+    {
+      "id": 8,
+      "symbol": "frxXAUUSD",
+      "side": "buy",
+      "tag": "ema-cross-up",
+      "signalTime": 1796220000,
+      "entryTime": 1796223600,
+      "entry": 3658.485,
+      "sl": 3621.75165,
+      "tp": 3731.95171,
+      "exitTime": 1796292000,
+      "exit": 3731.77671,
+      "exitReason": "tp",
+      "r": 1.995
     }
   ],
   "stats": {
-    "trades": 6,
-    "wins": 6,
-    "losses": 0,
-    "winRate": 100,
+    "trades": 8,
+    "wins": 7,
+    "losses": 1,
+    "winRate": 87.5,
     "avgWinR": 1.995,
-    "avgLossR": null,
-    "expectancyR": 1.995,
-    "profitFactor": null,
-    "totalR": 11.97,
-    "maxDrawdownR": 0,
-    "longestLosingStreak": 0
+    "avgLossR": -1.004,
+    "expectancyR": 1.62,
+    "profitFactor": 13.91,
+    "totalR": 12.96,
+    "maxDrawdownR": 1,
+    "longestLosingStreak": 1
   }
 }
