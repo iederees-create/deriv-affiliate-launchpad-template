@@ -4,7 +4,7 @@
   "name": "Gold London Breakout",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-03T11:21:08.237Z",
+  "lastRunAt": "2026-12-04T07:48:47.465Z",
   "assumptions": {
     "spread": {
       "frxXAUUSD": 0.35
@@ -15,20 +15,9 @@
   },
   "symbols": {
     "frxXAUUSD": {
-      "lastProcessed": 1796292000,
+      "lastProcessed": 1796364000,
       "pending": null,
-      "open": {
-        "side": "buy",
-        "signalTime": 1796288400,
-        "entryTime": 1796292000,
-        "entry": 3699.195,
-        "sl": 3638.09,
-        "tp": 3790.8525,
-        "risk": 61.105,
-        "timeExitHour": 20,
-        "entryDay": 20790,
-        "tag": "asian-high-break"
-      },
+      "open": null,
       "ctx": {
         "lastTradeDay": 20790
       }
@@ -173,18 +162,33 @@
       "exit": 3662.605,
       "exitReason": "time",
       "r": 0.696
+    },
+    {
+      "id": 10,
+      "symbol": "frxXAUUSD",
+      "side": "buy",
+      "tag": "asian-high-break",
+      "signalTime": 1796288400,
+      "entryTime": 1796292000,
+      "entry": 3699.195,
+      "sl": 3638.09,
+      "tp": 3790.8525,
+      "exitTime": 1796328000,
+      "exit": 3756.785,
+      "exitReason": "time",
+      "r": 0.942
     }
   ],
   "stats": {
-    "trades": 9,
-    "wins": 5,
+    "trades": 10,
+    "wins": 6,
     "losses": 4,
-    "winRate": 55.6,
-    "avgWinR": 1.072,
+    "winRate": 60,
+    "avgWinR": 1.051,
     "avgLossR": -0.753,
-    "expectancyR": 0.261,
-    "profitFactor": 1.78,
-    "totalR": 2.35,
+    "expectancyR": 0.329,
+    "profitFactor": 2.09,
+    "totalR": 3.29,
     "maxDrawdownR": 2.48,
     "longestLosingStreak": 3
   }

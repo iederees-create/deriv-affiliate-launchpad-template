@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-03T11:21:08.237Z",
+  "lastRunAt": "2026-12-04T07:48:47.465Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,7 +17,7 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796292000,
+      "lastProcessed": 1796364000,
       "pending": null,
       "open": null,
       "ctx": {
@@ -25,19 +25,25 @@
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1796292000,
-      "pending": null,
+      "lastProcessed": 1796364000,
+      "pending": {
+        "side": "sell",
+        "slLevel": 1.2960906782052857,
+        "rr": 2,
+        "tag": "retest-hold-down",
+        "signalTime": 1796364000
+      },
       "open": null,
       "ctx": {
-        "lastBreakoutTime": 1796270400
+        "lastBreakoutTime": 1796360400
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1796292000,
+      "lastProcessed": 1796364000,
       "pending": null,
       "open": null,
       "ctx": {
-        "lastBreakoutTime": 1796205600
+        "lastBreakoutTime": 1796288400
       }
     }
   },
@@ -1320,18 +1326,33 @@
       "exit": 161.20951,
       "exitReason": "sl",
       "r": -1.036
+    },
+    {
+      "id": 86,
+      "symbol": "frxUSDJPY",
+      "side": "sell",
+      "tag": "retest-hold-down",
+      "signalTime": 1796299200,
+      "entryTime": 1796302800,
+      "entry": 160.283,
+      "sl": 160.59805,
+      "tp": 159.65289,
+      "exitTime": 1796306400,
+      "exit": 160.60605,
+      "exitReason": "sl",
+      "r": -1.025
     }
   ],
   "stats": {
-    "trades": 85,
+    "trades": 86,
     "wins": 33,
-    "losses": 52,
-    "winRate": 38.8,
+    "losses": 53,
+    "winRate": 38.4,
     "avgWinR": 1.953,
     "avgLossR": -1.047,
-    "expectancyR": 0.118,
-    "profitFactor": 1.18,
-    "totalR": 10.01,
+    "expectancyR": 0.104,
+    "profitFactor": 1.16,
+    "totalR": 8.98,
     "maxDrawdownR": 10.47,
     "longestLosingStreak": 10
   }
