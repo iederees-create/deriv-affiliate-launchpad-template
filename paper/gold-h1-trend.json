@@ -4,7 +4,7 @@
   "name": "Gold H1 Trend",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-04T07:48:47.465Z",
+  "lastRunAt": "2026-12-04T16:54:17.703Z",
   "assumptions": {
     "spread": {
       "frxXAUUSD": 0.35
@@ -15,9 +15,20 @@
   },
   "symbols": {
     "frxXAUUSD": {
-      "lastProcessed": 1796364000,
+      "lastProcessed": 1796396400,
       "pending": null,
-      "open": null,
+      "open": {
+        "side": "buy",
+        "signalTime": 1796389200,
+        "entryTime": 1796392800,
+        "entry": 3708.675,
+        "sl": 3661.57405,
+        "tp": 3802.87689,
+        "risk": 47.10095,
+        "timeExitHour": null,
+        "entryDay": 20791,
+        "tag": "ema-cross-up"
+      },
       "ctx": {}
     }
   },
@@ -145,18 +156,33 @@
       "exit": 3731.77671,
       "exitReason": "tp",
       "r": 1.995
+    },
+    {
+      "id": 9,
+      "symbol": "frxXAUUSD",
+      "side": "sell",
+      "tag": "ema-cross-down",
+      "signalTime": 1796385600,
+      "entryTime": 1796389200,
+      "entry": 3648.925,
+      "sl": 3686.76448,
+      "tp": 3573.24604,
+      "exitTime": 1796389200,
+      "exit": 3686.93948,
+      "exitReason": "sl",
+      "r": -1.005
     }
   ],
   "stats": {
-    "trades": 8,
+    "trades": 9,
     "wins": 7,
-    "losses": 1,
-    "winRate": 87.5,
+    "losses": 2,
+    "winRate": 77.8,
     "avgWinR": 1.995,
     "avgLossR": -1.004,
-    "expectancyR": 1.62,
-    "profitFactor": 13.91,
-    "totalR": 12.96,
+    "expectancyR": 1.328,
+    "profitFactor": 6.95,
+    "totalR": 11.95,
     "maxDrawdownR": 1,
     "longestLosingStreak": 1
   }
