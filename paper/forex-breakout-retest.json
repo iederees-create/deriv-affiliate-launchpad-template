@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-07T07:52:12.471Z",
+  "lastRunAt": "2026-12-07T21:45:38.621Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,15 +17,26 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796623200,
+      "lastProcessed": 1796673600,
       "pending": null,
-      "open": null,
+      "open": {
+        "side": "buy",
+        "signalTime": 1796644800,
+        "entryTime": 1796648400,
+        "entry": 1.08641,
+        "sl": 1.08536,
+        "tp": 1.08851,
+        "risk": 0.00105,
+        "timeExitHour": null,
+        "entryDay": 20794,
+        "tag": "retest-hold-up"
+      },
       "ctx": {
-        "lastBreakoutTime": 1796367600
+        "lastBreakoutTime": 1796637600
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1796623200,
+      "lastProcessed": 1796673600,
       "pending": null,
       "open": null,
       "ctx": {
@@ -33,11 +44,22 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1796623200,
+      "lastProcessed": 1796673600,
       "pending": null,
-      "open": null,
+      "open": {
+        "side": "sell",
+        "signalTime": 1796641200,
+        "entryTime": 1796644800,
+        "entry": 160.361,
+        "sl": 160.49294,
+        "tp": 160.09713,
+        "risk": 0.13194,
+        "timeExitHour": null,
+        "entryDay": 20794,
+        "tag": "retest-hold-down"
+      },
       "ctx": {
-        "lastBreakoutTime": 1796389200
+        "lastBreakoutTime": 1796637600
       }
     }
   },
