@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-08T07:35:53.070Z",
+  "lastRunAt": "2026-12-08T20:17:04.456Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,26 +17,15 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796709600,
+      "lastProcessed": 1796756400,
       "pending": null,
-      "open": {
-        "side": "buy",
-        "signalTime": 1796644800,
-        "entryTime": 1796648400,
-        "entry": 1.08641,
-        "sl": 1.08536,
-        "tp": 1.08851,
-        "risk": 0.00105,
-        "timeExitHour": null,
-        "entryDay": 20794,
-        "tag": "retest-hold-up"
-      },
+      "open": null,
       "ctx": {
         "lastBreakoutTime": 1796637600
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1796709600,
+      "lastProcessed": 1796756400,
       "pending": null,
       "open": null,
       "ctx": {
@@ -44,11 +33,22 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1796709600,
+      "lastProcessed": 1796756400,
       "pending": null,
-      "open": null,
+      "open": {
+        "side": "buy",
+        "signalTime": 1796731200,
+        "entryTime": 1796734800,
+        "entry": 160.657,
+        "sl": 160.54626,
+        "tp": 160.87848,
+        "risk": 0.11074,
+        "timeExitHour": null,
+        "entryDay": 20795,
+        "tag": "retest-hold-up"
+      },
       "ctx": {
-        "lastBreakoutTime": 1796637600
+        "lastBreakoutTime": 1796727600
       }
     }
   },
@@ -1406,19 +1406,34 @@
       "exit": 160.50094,
       "exitReason": "sl",
       "r": -1.061
+    },
+    {
+      "id": 91,
+      "symbol": "frxEURUSD",
+      "side": "buy",
+      "tag": "retest-hold-up",
+      "signalTime": 1796644800,
+      "entryTime": 1796648400,
+      "entry": 1.08641,
+      "sl": 1.08536,
+      "tp": 1.08851,
+      "exitTime": 1796716800,
+      "exit": 1.0853,
+      "exitReason": "sl",
+      "r": -1.057
     }
   ],
   "stats": {
-    "trades": 90,
+    "trades": 91,
     "wins": 33,
-    "losses": 57,
-    "winRate": 36.7,
+    "losses": 58,
+    "winRate": 36.3,
     "avgWinR": 1.953,
     "avgLossR": -1.046,
-    "expectancyR": 0.054,
-    "profitFactor": 1.08,
-    "totalR": 4.82,
-    "maxDrawdownR": 11.18,
+    "expectancyR": 0.041,
+    "profitFactor": 1.06,
+    "totalR": 3.77,
+    "maxDrawdownR": 12.23,
     "longestLosingStreak": 10
   }
 }
