@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-07T21:45:38.621Z",
+  "lastRunAt": "2026-12-08T07:35:53.070Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,7 +17,7 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796673600,
+      "lastProcessed": 1796709600,
       "pending": null,
       "open": {
         "side": "buy",
@@ -36,7 +36,7 @@
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1796673600,
+      "lastProcessed": 1796709600,
       "pending": null,
       "open": null,
       "ctx": {
@@ -44,20 +44,9 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1796673600,
+      "lastProcessed": 1796709600,
       "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1796641200,
-        "entryTime": 1796644800,
-        "entry": 160.361,
-        "sl": 160.49294,
-        "tp": 160.09713,
-        "risk": 0.13194,
-        "timeExitHour": null,
-        "entryDay": 20794,
-        "tag": "retest-hold-down"
-      },
+      "open": null,
       "ctx": {
         "lastBreakoutTime": 1796637600
       }
@@ -1402,19 +1391,34 @@
       "exit": 160.77251,
       "exitReason": "sl",
       "r": -1.031
+    },
+    {
+      "id": 90,
+      "symbol": "frxUSDJPY",
+      "side": "sell",
+      "tag": "retest-hold-down",
+      "signalTime": 1796641200,
+      "entryTime": 1796644800,
+      "entry": 160.361,
+      "sl": 160.49294,
+      "tp": 160.09713,
+      "exitTime": 1796702400,
+      "exit": 160.50094,
+      "exitReason": "sl",
+      "r": -1.061
     }
   ],
   "stats": {
-    "trades": 89,
+    "trades": 90,
     "wins": 33,
-    "losses": 56,
-    "winRate": 37.1,
+    "losses": 57,
+    "winRate": 36.7,
     "avgWinR": 1.953,
     "avgLossR": -1.046,
-    "expectancyR": 0.066,
-    "profitFactor": 1.1,
-    "totalR": 5.88,
-    "maxDrawdownR": 10.47,
+    "expectancyR": 0.054,
+    "profitFactor": 1.08,
+    "totalR": 4.82,
+    "maxDrawdownR": 11.18,
     "longestLosingStreak": 10
   }
 }
