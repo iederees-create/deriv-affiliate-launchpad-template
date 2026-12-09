@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-08T20:17:04.456Z",
+  "lastRunAt": "2026-12-09T05:35:10.010Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,7 +17,7 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1796756400,
+      "lastProcessed": 1796788800,
       "pending": null,
       "open": null,
       "ctx": {
@@ -25,30 +25,41 @@
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1796756400,
-      "pending": null,
-      "open": null,
-      "ctx": {
-        "lastBreakoutTime": 1796360400
-      }
-    },
-    "frxUSDJPY": {
-      "lastProcessed": 1796756400,
+      "lastProcessed": 1796788800,
       "pending": null,
       "open": {
         "side": "buy",
-        "signalTime": 1796731200,
-        "entryTime": 1796734800,
-        "entry": 160.657,
-        "sl": 160.54626,
-        "tp": 160.87848,
-        "risk": 0.11074,
+        "signalTime": 1796781600,
+        "entryTime": 1796785200,
+        "entry": 1.30223,
+        "sl": 1.30122,
+        "tp": 1.30425,
+        "risk": 0.00101,
         "timeExitHour": null,
-        "entryDay": 20795,
+        "entryDay": 20796,
         "tag": "retest-hold-up"
       },
       "ctx": {
-        "lastBreakoutTime": 1796727600
+        "lastBreakoutTime": 1796778000
+      }
+    },
+    "frxUSDJPY": {
+      "lastProcessed": 1796788800,
+      "pending": null,
+      "open": {
+        "side": "buy",
+        "signalTime": 1796778000,
+        "entryTime": 1796781600,
+        "entry": 160.914,
+        "sl": 160.77465,
+        "tp": 161.19271,
+        "risk": 0.13935,
+        "timeExitHour": null,
+        "entryDay": 20796,
+        "tag": "retest-hold-up"
+      },
+      "ctx": {
+        "lastBreakoutTime": 1796774400
       }
     }
   },
@@ -1421,18 +1432,33 @@
       "exit": 1.0853,
       "exitReason": "sl",
       "r": -1.057
+    },
+    {
+      "id": 92,
+      "symbol": "frxUSDJPY",
+      "side": "buy",
+      "tag": "retest-hold-up",
+      "signalTime": 1796731200,
+      "entryTime": 1796734800,
+      "entry": 160.657,
+      "sl": 160.54626,
+      "tp": 160.87848,
+      "exitTime": 1796774400,
+      "exit": 160.87048,
+      "exitReason": "tp",
+      "r": 1.928
     }
   ],
   "stats": {
-    "trades": 91,
-    "wins": 33,
+    "trades": 92,
+    "wins": 34,
     "losses": 58,
-    "winRate": 36.3,
+    "winRate": 37,
     "avgWinR": 1.953,
     "avgLossR": -1.046,
-    "expectancyR": 0.041,
-    "profitFactor": 1.06,
-    "totalR": 3.77,
+    "expectancyR": 0.062,
+    "profitFactor": 1.09,
+    "totalR": 5.69,
     "maxDrawdownR": 12.23,
     "longestLosingStreak": 10
   }
