@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T07:42:52.814Z",
+  "updatedAt": "2026-12-15T04:56:59.598Z",
   "strategies": [
     {
       "slug": "gold-h1-trend",
       "name": "Gold H1 Trend",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-14T07:42:52.814Z",
+      "lastRunAt": "2026-12-15T04:56:59.598Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -28,21 +28,21 @@
       "slug": "gold-london-breakout",
       "name": "Gold London Breakout",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-14T07:42:52.814Z",
+      "lastRunAt": "2026-12-15T04:56:59.598Z",
       "symbols": [
         "frxXAUUSD"
       ],
       "open": [],
       "stats": {
-        "trades": 11,
-        "wins": 7,
+        "trades": 12,
+        "wins": 8,
         "losses": 4,
-        "winRate": 63.6,
-        "avgWinR": 0.952,
+        "winRate": 66.7,
+        "avgWinR": 0.902,
         "avgLossR": -0.753,
-        "expectancyR": 0.332,
-        "profitFactor": 2.21,
-        "totalR": 3.65,
+        "expectancyR": 0.35,
+        "profitFactor": 2.39,
+        "totalR": 4.2,
         "maxDrawdownR": 2.48,
         "longestLosingStreak": 3
       }
@@ -51,7 +51,7 @@
       "slug": "forex-breakout-retest",
       "name": "Forex Breakout and Retest",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-14T07:42:52.814Z",
+      "lastRunAt": "2026-12-15T04:56:59.598Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
@@ -59,21 +59,26 @@
       ],
       "open": [
         {
+          "symbol": "frxEURUSD",
+          "side": "sell",
+          "entryTime": 1797238800
+        },
+        {
           "symbol": "frxGBPUSD",
           "side": "sell",
           "entryTime": 1796918400
         }
       ],
       "stats": {
-        "trades": 96,
+        "trades": 97,
         "wins": 36,
-        "losses": 60,
-        "winRate": 37.5,
+        "losses": 61,
+        "winRate": 37.1,
         "avgWinR": 1.952,
         "avgLossR": -1.047,
-        "expectancyR": 0.078,
-        "profitFactor": 1.12,
-        "totalR": 7.48,
+        "expectancyR": 0.066,
+        "profitFactor": 1.1,
+        "totalR": 6.4,
         "maxDrawdownR": 12.42,
         "longestLosingStreak": 10
       }
@@ -82,7 +87,7 @@
       "slug": "forex-rsi-bollinger-reversion",
       "name": "Forex RSI/Bollinger Reversion",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-14T07:42:52.814Z",
+      "lastRunAt": "2026-12-15T04:56:59.598Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
