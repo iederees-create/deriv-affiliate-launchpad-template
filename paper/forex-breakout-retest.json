@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-17T02:15:46.150Z",
+  "lastRunAt": "2026-12-17T09:37:54.757Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,26 +17,15 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1797469200,
+      "lastProcessed": 1797494400,
       "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1797440400,
-        "entryTime": 1797444000,
-        "entry": 1.06657,
-        "sl": 1.06897,
-        "tp": 1.06178,
-        "risk": 0.0024,
-        "timeExitHour": null,
-        "entryDay": 20803,
-        "tag": "retest-hold-down"
-      },
+      "open": null,
       "ctx": {
         "lastBreakoutTime": 1797436800
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1797469200,
+      "lastProcessed": 1797494400,
       "pending": null,
       "open": {
         "side": "sell",
@@ -55,7 +44,7 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1797469200,
+      "lastProcessed": 1797494400,
       "pending": null,
       "open": null,
       "ctx": {
@@ -1612,18 +1601,33 @@
       "exit": 162.12014,
       "exitReason": "sl",
       "r": -1.057
+    },
+    {
+      "id": 104,
+      "symbol": "frxEURUSD",
+      "side": "sell",
+      "tag": "retest-hold-down",
+      "signalTime": 1797440400,
+      "entryTime": 1797444000,
+      "entry": 1.06657,
+      "sl": 1.06897,
+      "tp": 1.06178,
+      "exitTime": 1797494400,
+      "exit": 1.06903,
+      "exitReason": "sl",
+      "r": -1.025
     }
   ],
   "stats": {
-    "trades": 103,
+    "trades": 104,
     "wins": 39,
-    "losses": 64,
-    "winRate": 37.9,
+    "losses": 65,
+    "winRate": 37.5,
     "avgWinR": 1.954,
     "avgLossR": -1.048,
-    "expectancyR": 0.089,
-    "profitFactor": 1.14,
-    "totalR": 9.14,
+    "expectancyR": 0.078,
+    "profitFactor": 1.12,
+    "totalR": 8.12,
     "maxDrawdownR": 12.42,
     "longestLosingStreak": 10
   }
