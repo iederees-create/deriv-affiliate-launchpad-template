@@ -88,7 +88,7 @@ export function RelayBar() {
 
   return (
     <aside className="relay-bar" aria-label="Next step for this visit">
-      <style>{".relay-bar{margin:16px auto;max-width:1100px;padding:14px 16px;border:1px solid rgba(107,228,196,.35);border-radius:16px;background:#101a2b;display:grid;gap:8px}.relay-bar p{margin:0}.relay-links{color:#8ab4ff;font-size:13px}"}</style>
+      <style>{".relay-bar{margin:16px auto;width:min(1100px,calc(100% - 36px));padding:14px 16px;border:1px solid rgba(107,228,196,.35);border-radius:16px;background:#101a2b;color:#e8edf7;display:grid;gap:8px}.relay-bar p{margin:0;color:#e8edf7}.relay-bar .fine-print{color:#cbd5e1}.relay-links{color:#8ab4ff;font-size:13px}.relay-bar .cta-ghost{color:#e8edf7;border-color:#3d5278}"}</style>
       <p>{decision.headline}</p>
       <div>{action}</div>
       <p className="fine-print">Demo funds only. Trading involves risk. Not financial advice. Referral code {REFERRAL}. Partner link {PARTNER}.</p>

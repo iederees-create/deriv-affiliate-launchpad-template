@@ -36,7 +36,6 @@ export function CTA({ href, children, variant = "primary", whatsapp = false }: C
   );
 }
 
-export function WhatsAppCTA({ label = "Message on WhatsApp" }: { label?: string }) {
-  const clean = affiliateConfig.whatsappNumber.replace(/[^\d]/g, "");
-  return <CTA href={`https://wa.me/${clean}`} whatsapp>{label}</CTA>;
+export function WhatsAppCTA({ label = "Chat on WhatsApp" }: { label?: string }) {
+  return <CTA href={affiliateConfig.whatsappChatUrl} whatsapp>{label}</CTA>;
 }

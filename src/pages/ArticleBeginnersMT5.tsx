@@ -84,7 +84,7 @@ export function ArticleBeginnersMT5() {
           </p>
           <div className="cta-row">
             <CTA href={affiliateConfig.demoAccountLink}>Create Account</CTA>
-            <WhatsAppCTA label="Need help setting up?" />
+            <WhatsAppCTA label="Chat on WhatsApp" />
           </div>
         </footer>
       </article>

@@ -8,16 +8,16 @@ export function RiskDisclosure() {
     <>
       <Seo
         title="Risk Disclosure | Apex Trade Network"
-        description="Clear affiliate and trading risk disclosure page for a broker affiliate website template."
+        description="Risk and affiliate disclosure for Apex Trade Network, an independent Deriv partner desk. Trading involves risk of loss. Not financial advice."
         path="/risk-disclosure"
       />
       <section className="page-hero risk-hero">
         <p className="eyebrow">Risk disclosure</p>
         <h1>Trading involves risk. Visitors should understand risk before trading.</h1>
-        <p>{affiliateConfig.riskDisclaimer}</p>
+        <p>{affiliateConfig.mandatoryDisclosure}</p>
       </section>
       <section className="section">
-        <SectionHeader title="Core disclosures" text="Keep this page visible in the footer and before high-intent CTAs." />
+        <SectionHeader title="Core disclosures" text="Read these before you open a demo, a live account, or a partner account." />
         <div className="card-grid">
           <Card icon={AlertTriangle} title="Trading involves risk">
             Market outcomes are uncertain. Visitors can lose money and should not trade money they cannot afford to lose.

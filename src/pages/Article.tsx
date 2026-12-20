@@ -59,7 +59,7 @@ export function Article() {
           <div className="cta-row">
             <CTA href="/deriv-affiliate-launchpad-template/tools">Open the tools</CTA>
             <CTA href={affiliateConfig.demoAccountLink} variant="secondary">Open a Deriv demo</CTA>
-            <WhatsAppCTA label="Ask a process question" />
+            <WhatsAppCTA label="Chat on WhatsApp" />
           </div>
           <p><Link className="text-link" to="/blog">Back to all posts</Link></p>
         </footer>
