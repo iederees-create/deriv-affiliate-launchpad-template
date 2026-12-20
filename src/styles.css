@@ -16,6 +16,12 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   background: var(--bg);
@@ -896,7 +902,7 @@ button.cta {
 .eclipse-scan { display: grid; gap: 12px; }
 .eclipse-scan-head { display: flex; justify-content: space-between; gap: 16px; align-items: end; }
 .eclipse-scan-head p:last-child { max-width: 28rem; margin: 0; font-size: 0.9rem; }
-.scan-scroll { overflow-x: auto; border: 1px solid #2a3a55; border-radius: 16px; }
+.scan-scroll { overflow-x: auto; width: 100%; max-width: 100%; min-width: 0; border: 1px solid #2a3a55; border-radius: 16px; }
 .scan-grid { width: 100%; min-width: 860px; border-collapse: collapse; font-size: 0.78rem; }
 .scan-grid th, .scan-grid td { padding: 8px 6px; border-bottom: 1px solid #2a3a55; text-align: center; }
 .scan-grid thead th { color: #8fa3c0; font-weight: 700; background: #152238; }
@@ -1079,4 +1085,234 @@ button.cta {
 .paper-table th {
   color: var(--muted);
   font-weight: 600;
+}
+
+.offer-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 10px 18px;
+  background: #212121;
+  color: #ffffff;
+  text-align: center;
+}
+
+.offer-banner p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.offer-banner a {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.market-strip {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  overflow-x: auto;
+}
+
+.market-strip-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: min(1140px, calc(100% - 36px));
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 10px 0 4px;
+  overflow-x: auto;
+}
+
+.market-strip-status {
+  margin: 0;
+  min-width: max-content;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.market-strip-list {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.market-strip-list li {
+  display: grid;
+  min-width: 108px;
+  gap: 2px;
+}
+
+.market-strip-list span,
+.market-strip-list em,
+.market-strip-note {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-style: normal;
+}
+
+.market-strip-list strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.market-strip-note {
+  width: min(1140px, calc(100% - 36px));
+  margin: 0 auto;
+  padding: 0 0 8px;
+}
+
+.offer-card,
+.offer-footer-cta {
+  width: min(1140px, calc(100% - 36px));
+  margin: 36px auto 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.offer-card h2,
+.offer-footer-cta h2 {
+  margin: 8px 0 12px;
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  line-height: 1.2;
+}
+
+.offer-card p,
+.offer-footer-cta p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.offer-footer-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.live-chart {
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.live-chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.live-chart canvas {
+  display: block;
+  width: 100%;
+  height: 220px;
+}
+
+.starter-guide-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.starter-guide-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.starter-guide-form input {
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.faq-item p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.offer-benefit-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+  .offer-footer-cta,
+  .offer-benefit-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+.lesson-block .cta-row {
+  margin-top: 16px;
+}
+
+.market-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.market-card {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.market-card h2 {
+  margin: 6px 0 8px;
+  font-size: 1.2rem;
+}
+
+.market-card-price {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.market-card p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .market-board {
+    grid-template-columns: 1fr;
+  }
+
+  .market-strip-list {
+    flex-wrap: wrap;
+  }
 }

@@ -272,7 +272,7 @@ export function Desk() {
               <h3>{item.title}</h3>
               <p>{item.summary}</p>
               {item.href === "whatsapp" ? (
-                <WhatsAppCTA label={item.title} />
+                <WhatsAppCTA label="Chat on WhatsApp" />
               ) : (
                 <CTA href={offerHref(item.href)} variant="ghost">{item.title}</CTA>
               )}

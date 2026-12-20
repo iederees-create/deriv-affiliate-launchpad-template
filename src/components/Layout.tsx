@@ -6,20 +6,20 @@ import { ArticleNarrator } from "./ArticleNarrator";
 import { RelayBar } from "./RelayBar";
 import { useAuth } from "./AuthProvider";
 import { isAdminUser } from "../lib/admin";
+import { LiveMarketStrip } from "./LiveMarketStrip";
+import { OfferBanner, OfferCard, OfferFooterCta } from "./OfferPromo";
 
 const navItems = [
+  ["/learn", "Learn"],
+  ["/markets", "Markets"],
+  ["/ai-assistant", "AI assistant"],
+  ["/partners", "Become a Partner"],
   ["/tools", "Tools"],
   ["/desk", "Desk"],
   ["/lab", "Live test"],
-  ["/strategies", "Strategies"],
   ["/kit", "Free kit"],
-  ["/weekly-challenge", "Live demo challenge"],
-  ["/partners", "Partners"],
-  ["/learn", "Learn"],
   ["/blog", "Blog"],
-  ["/platforms", "Platforms"],
-  ["/members", "VIP Area"],
-  ["/risk-disclosure", "Risk"],
+  ["/about", "About"],
   ["/contact", "Contact"]
 ] as const;
 
@@ -72,6 +72,22 @@ const pageNarrations: Record<string, { title: string; description: string; secti
     title: "Hello, and welcome to the contact page.",
     description: "If something is unclear or you would simply like to ask a question, you are welcome to reach out by WhatsApp or email. Choose whichever option feels easiest for you."
   },
+  "/ai-assistant": {
+    title: "Welcome to the AI trading assistant offer.",
+    description: "This page explains a free starter guide and a done-for-you setup for testing trading ideas on a Deriv demo. There is no profit guarantee. Demo practice comes first, and any later live trade stays behind your own approval."
+  },
+  "/partners": {
+    title: "Welcome to the partner recruitment page.",
+    description: "This page explains how sub-partners can join under the Master Partner programme. Deriv sets and pays commissions. No income is guaranteed."
+  },
+  "/markets": {
+    title: "Welcome to the educational market board.",
+    description: "These are live public Deriv prices for education. They are not trading signals, and they do not predict the next move."
+  },
+  "/about": {
+    title: "Welcome to the about and disclosures page.",
+    description: "Apex Trade Network is an independent partner desk run by Iederees Francis. It is not official Deriv. Trading involves risk of loss."
+  },
   "/auth": {
     title: "Welcome to your private account area.",
     description: "Sign in when you are ready, and keep your login details private. Your account gives you access to educational planning tools designed to support patience, consistency, and better trading habits.",
@@ -114,9 +130,11 @@ export function Layout() {
   const { user } = useAuth();
   const narration = pageNarrations[pathname];
   const showAdmin = isAdminUser(user);
+  const onOfferPage = pathname === "/ai-assistant";
 
   return (
     <div className="site-shell">
+      {onOfferPage ? null : <OfferBanner />}
       <header className="site-header">
         <Link to="/" className="brand" aria-label={`${affiliateConfig.brandName} home`}>
           <span className="brand-mark"><ShieldCheck size={18} aria-hidden="true" /></span>
@@ -138,6 +156,7 @@ export function Layout() {
           </a>
         </nav>
       </header>
+      <LiveMarketStrip />
       <RelayBar />
       <main>
         {narration ? (
@@ -146,22 +165,30 @@ export function Layout() {
           </div>
         ) : null}
         <Outlet />
+        {onOfferPage ? null : <OfferCard />}
       </main>
+      {onOfferPage ? null : <OfferFooterCta />}
       <footer className="site-footer">
         <div>
           <strong>{affiliateConfig.productName}</strong>
-          <p>Independent desk by {affiliateConfig.affiliateOwnerName}. Not financial advice and not an official Deriv website.</p>
+          <p>{affiliateConfig.mandatoryDisclosure}</p>
           <p className="fine-print">{affiliateConfig.email} · {affiliateConfig.whatsappNumber}</p>
         </div>
         <div className="footer-links">
-          <Link to="/desk">Beginner desk</Link>
+          <Link to="/about">About and disclosures</Link>
+          <Link to="/learn">Learn</Link>
+          <Link to="/markets">Markets</Link>
+          <Link to="/ai-assistant">AI assistant</Link>
+          <Link to="/partners">Become a Partner</Link>
           <Link to="/risk-disclosure">Risk disclosure</Link>
           <Link to="/contact">Contact</Link>
-          <Link to="/lab">Live practice test</Link>
-          <Link to="/strategies">Strategies</Link>
-          <a href={partnerCampaignUrl("footer", "site")} target="_blank" rel="noreferrer">Open Deriv demo</a>
+          <a href={affiliateConfig.primaryAffiliateLink} target="_blank" rel="noreferrer">Client signup</a>
           <span>Referral code {affiliateConfig.referralCode}</span>
-          {filledSocialLinks().map((item) => (
+          <a href={affiliateConfig.masterPartnerLink} target="_blank" rel="noreferrer">Partner signup</a>
+          <span>Partner code {affiliateConfig.masterPartnerCode}</span>
+          <a href={affiliateConfig.whatsappChatUrl} target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+          <a href={affiliateConfig.socialLinks.tiktok} target="_blank" rel="noreferrer">TikTok @tradegrurufx</a>
+          {filledSocialLinks().filter((item) => item.key !== "tiktok").map((item) => (
             <a key={item.key} href={item.href} target="_blank" rel="noreferrer">{item.label}</a>
           ))}
         </div>

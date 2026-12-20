@@ -23,4 +23,16 @@ describe("affiliate public surfaces", () => {
     expect(href).toContain("wa.me/27762851980");
     expect(href).toContain(encodeURIComponent(affiliateConfig.sitWithMe.whatsappMessage));
   });
+
+  it("keeps client signup and partner recruitment links distinct", () => {
+    expect(affiliateConfig.primaryAffiliateLink).toBe("https://t.deriv.link?t=VQGBGPUYGJDZ");
+    expect(affiliateConfig.referralCode).toBe("28EX72Q47LR4");
+    expect(affiliateConfig.masterPartnerLink).toBe("https://t.deriv.link?t=CJPM6RJH7U55");
+    expect(affiliateConfig.masterPartnerCode).toBe("PY57FVFTTZGU");
+    expect(affiliateConfig.whatsappChatUrl).toBe("https://wa.me/27762851980");
+    expect(affiliateConfig.socialLinks.tiktok).toBe("https://www.tiktok.com/@tradegrurufx");
+    expect(affiliateConfig.mandatoryDisclosure).toBe(
+      "Independent partner desk, not official Deriv. Trading involves risk of loss. Not financial advice. Demo practice recommended. We may earn a commission if you sign up through our links."
+    );
+  });
 });

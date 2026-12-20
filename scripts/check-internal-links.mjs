@@ -18,6 +18,11 @@ if (!fs.existsSync(sitemap)) {
 const sitemapText = fs.readFileSync(sitemap, "utf8");
 const requiredPaths = [
   "/",
+  "/ai-assistant",
+  "/markets",
+  "/about",
+  "/learn",
+  "/partners",
   "/how-it-works",
   "/partner-programme",
   "/platforms",

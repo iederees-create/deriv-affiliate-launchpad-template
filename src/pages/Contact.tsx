@@ -1,6 +1,7 @@
 import { Mail, MessageCircle } from "lucide-react";
 import { CTA, WhatsAppCTA } from "../components/CTA";
 import { SectionHeader } from "../components/Section";
+import { DisclosureBand } from "../components/Section";
 import { Seo } from "../components/Seo";
 import { affiliateConfig } from "../config/affiliateConfig";
 
@@ -21,7 +22,7 @@ export function Contact() {
         <div className="panel">
           <MessageCircle aria-hidden="true" />
           <SectionHeader title="WhatsApp" text={affiliateConfig.whatsappNumber} />
-          <WhatsAppCTA label="Message on WhatsApp" />
+          <WhatsAppCTA label="Chat on WhatsApp" />
         </div>
         <div className="panel">
           <Mail aria-hidden="true" />
@@ -29,6 +30,7 @@ export function Contact() {
           <CTA href={`mailto:${affiliateConfig.email}`} variant="secondary">{affiliateConfig.email}</CTA>
         </div>
       </section>
+      <DisclosureBand />
     </>
   );
 }

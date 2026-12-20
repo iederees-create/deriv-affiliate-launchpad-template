@@ -85,7 +85,7 @@ export function Kit() {
         </ul>
         <div className="cta-row">
           <CTA href={whatsappUrl(affiliateConfig.sitWithMe.whatsappMessage)} whatsapp>
-            Book {affiliateConfig.sitWithMe.priceLabel} on WhatsApp
+            Chat on WhatsApp
           </CTA>
           <CTA href={partnerCampaignUrl("kit-session", "site")} variant="secondary">
             Open a tagged Deriv demo

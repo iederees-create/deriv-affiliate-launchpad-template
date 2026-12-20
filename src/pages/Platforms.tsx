@@ -1,6 +1,6 @@
 import { Bot, CandlestickChart, ChartArea, LineChart, MonitorSmartphone, Smartphone } from "lucide-react";
 import { CTA } from "../components/CTA";
-import { Card, SectionHeader } from "../components/Section";
+import { Card, DisclosureBand, SectionHeader } from "../components/Section";
 import { Seo } from "../components/Seo";
 import { affiliateConfig } from "../config/affiliateConfig";
 
@@ -17,28 +17,29 @@ export function Platforms() {
   return (
     <>
       <Seo
-        title="Trading Platform Cards for Broker Affiliate Funnels"
-        description="Rebrandable platform education cards for MT5, bot, web, mobile, cTrader, and TradingView affiliate funnels."
+        title={`Deriv platforms overview | ${affiliateConfig.brandName}`}
+        description="A plain overview of Deriv MT5, Deriv Bot, Deriv Trader, Deriv GO, cTrader and TradingView. Availability depends on account type and region."
         path="/platforms"
       />
       <section className="page-hero">
         <p className="eyebrow">Platform education</p>
-        <h1>Help visitors understand platform options before they click.</h1>
-        <p>Availability depends on broker programme, account type, country, regulation, and current product support.</p>
+        <h1>Understand the platform before you open an account.</h1>
+        <p>Availability depends on account type, country, regulation, and current product support. This is education, not a recommendation.</p>
       </section>
       <section className="section">
-        <SectionHeader title="Demo platform cards" text="Edit or remove cards to match the affiliate programme being promoted." />
+        <SectionHeader title="Platforms you may see on Deriv" text="Names and availability can change. Confirm on Deriv before you rely on a platform." />
         <div className="card-grid">
           {platforms.map(([title, text, Icon]) => <Card key={title} title={title} icon={Icon}>{text}</Card>)}
         </div>
       </section>
       <section className="section cta-panel">
         <div>
-          <h2>Route interested visitors to the configured demo link.</h2>
-          <p>Use demo-first routing for education-heavy audiences and stronger risk disclosure for live-account routes.</p>
+          <h2>Start on a free demo</h2>
+          <p>Open a practice account first. Referral code {affiliateConfig.referralCode}.</p>
         </div>
-        <CTA href={affiliateConfig.demoAccountLink}>Open demo account route</CTA>
+        <CTA href={affiliateConfig.primaryAffiliateLink}>Open a free Deriv demo account</CTA>
       </section>
+      <DisclosureBand />
     </>
   );
 }

@@ -3,13 +3,15 @@ import { Calendar, Clock } from "lucide-react";
 import { blogPosts } from "../data/blogPosts";
 import { Seo } from "../components/Seo";
 import { ShareBar } from "../components/ShareBar";
+import { DisclosureBand } from "../components/Section";
+import { affiliateConfig } from "../config/affiliateConfig";
 
 export function Blog() {
   return (
     <>
       <Seo
-        title="Trading Guides & Strategies"
-        description="Learn how to trade Synthetic Indices, Forex, and Crypto on Deriv. Read our latest guides and strategies."
+        title={`Education blog | ${affiliateConfig.brandName}`}
+        description="Demo-first guides on risk, synthetic indices, and Deriv platforms from an independent partner desk. Not financial advice."
         path="/blog"
         jsonLd={{
           "@context": "https://schema.org",
@@ -20,8 +22,8 @@ export function Blog() {
       />
       <section className="page-hero">
         <p className="eyebrow">Trading Strategies & Guides</p>
-        <h1>Master the Markets with our Expert Insights.</h1>
-        <p>Read our latest guides on trading synthetic indices, managing risk, and mastering the Deriv platforms.</p>
+        <h1>Read the risk notes before you read a setup.</h1>
+        <p>These guides are educational. They do not promise profits, win rates, or income.</p>
         <div className="blog-share">
           <ShareBar
             url="https://iederees-create.github.io/deriv-affiliate-launchpad-template/blog"
@@ -41,6 +43,7 @@ export function Blog() {
           </article>
         ))}
       </section>
+      <DisclosureBand />
     </>
   );
 }

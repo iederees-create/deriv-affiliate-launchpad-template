@@ -40,7 +40,7 @@ export function Home() {
           </p>
           <div className="cta-row">
             <CTA href={partnerCampaignUrl("home", "site")}>Open a free Deriv demo</CTA>
-            <a className="text-link" href={whatsappUrl("Hi Iederees, I watched Chart Select and opened a Deriv demo through your partner link.")}>Message me on WhatsApp</a>
+            <a className="text-link" href={whatsappUrl("Hi Iederees, I watched Chart Select and opened a Deriv demo through your partner link.")}>Chat on WhatsApp</a>
           </div>
           <p className="fine-print">Partner link {affiliateConfig.primaryAffiliateLink} · Referral code {affiliateConfig.referralCode}</p>
         </div>
@@ -114,7 +114,7 @@ export function Home() {
         </div>
         <div className="cta-row" style={{ marginTop: 24 }}>
           <CTA href="/deriv-affiliate-launchpad-template/tools">Use the free tools</CTA>
-          <WhatsAppCTA label="Say you opened a demo" />
+          <WhatsAppCTA label="Chat on WhatsApp" />
         </div>
       </section>
     </>

@@ -4,11 +4,14 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { Home } from "./pages/Home";
 import { HowItWorks } from "./pages/HowItWorks";
+import { AiAssistant } from "./pages/AiAssistant";
 import { Partners } from "./pages/Partners";
 import { WeeklyChallenge } from "./pages/WeeklyChallenge";
 import { PartnerProgramme } from "./pages/PartnerProgramme";
 import { Platforms } from "./pages/Platforms";
 import { Learn } from "./pages/Learn";
+import { Markets } from "./pages/Markets";
+import { About } from "./pages/About";
 import { Blog } from "./pages/Blog";
 import { LongArticle } from "./pages/LongArticle";
 import { ArticleDerivVsForex } from "./pages/ArticleDerivVsForex";
@@ -42,11 +45,14 @@ const router = createBrowserRouter(
       children: [
         { index: true, element: <Home /> },
         { path: "how-it-works", element: <HowItWorks /> },
+        { path: "ai-assistant", element: <AiAssistant /> },
         { path: "partner-programme", element: <PartnerProgramme /> },
         { path: "partners", element: <Partners /> },
         { path: "weekly-challenge", element: <WeeklyChallenge /> },
         { path: "platforms", element: <Platforms /> },
         { path: "learn", element: <Learn /> },
+        { path: "markets", element: <Markets /> },
+        { path: "about", element: <About /> },
         { path: "tools", element: <Tools /> },
         { path: "ecc-tools-cost-audit", element: <EccToolsCostAudit /> },
         { path: "desk", element: <Desk /> },

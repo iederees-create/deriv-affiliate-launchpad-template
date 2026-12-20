@@ -23,6 +23,9 @@ export const affiliateConfig = {
   learnBasicsLink: "/deriv-affiliate-launchpad-template/learn",
   whatsappNumber: "+27762851980",
   email: "iedereesfrancis@gmail.com",
+  whatsappChatUrl: "https://wa.me/27762851980",
+  mandatoryDisclosure:
+    "Independent partner desk, not official Deriv. Trading involves risk of loss. Not financial advice. Demo practice recommended. We may earn a commission if you sign up through our links.",
   disclosureText:
     "Affiliate disclosure: this site is independently run by Iederees Francis. I may earn a commission if you register, deposit, trade, or join a partner programme through the links on this site.",
   riskDisclaimer:

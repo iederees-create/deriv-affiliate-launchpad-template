@@ -86,7 +86,7 @@ export function ArticleDerivVsForex() {
           </p>
           <div className="cta-row">
             <CTA href={affiliateConfig.demoAccountLink}>Open Demo Account</CTA>
-            <WhatsAppCTA label="Ask a question" />
+            <WhatsAppCTA label="Chat on WhatsApp" />
           </div>
         </footer>
       </article>

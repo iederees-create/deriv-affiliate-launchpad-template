@@ -39,7 +39,7 @@ export function Card({
 export function DisclosureBand() {
   return (
     <section className="disclosure-band" aria-label="Important disclosures">
-      <strong>Important:</strong> Independent desk run by Iederees Francis. Not an official Deriv website. Not a trading bot. Not financial advice. Trading involves risk. I may earn a commission if you sign up through the partner link on this site.
+      Independent partner desk, not official Deriv. Trading involves risk of loss. Not financial advice. Demo practice recommended. We may earn a commission if you sign up through our links.
     </section>
   );
 }
