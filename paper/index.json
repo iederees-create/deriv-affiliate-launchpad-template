@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T05:19:39.815Z",
+  "updatedAt": "2026-12-21T14:56:18.559Z",
   "strategies": [
     {
       "slug": "gold-h1-trend",
       "name": "Gold H1 Trend",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-21T05:19:39.815Z",
+      "lastRunAt": "2026-12-21T14:56:18.559Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -28,7 +28,7 @@
       "slug": "gold-london-breakout",
       "name": "Gold London Breakout",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-21T05:19:39.815Z",
+      "lastRunAt": "2026-12-21T14:56:18.559Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -51,7 +51,7 @@
       "slug": "forex-breakout-retest",
       "name": "Forex Breakout and Retest",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-21T05:19:39.815Z",
+      "lastRunAt": "2026-12-21T14:56:18.559Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
@@ -62,23 +62,18 @@
           "symbol": "frxGBPUSD",
           "side": "sell",
           "entryTime": 1797408000
-        },
-        {
-          "symbol": "frxUSDJPY",
-          "side": "buy",
-          "entryTime": 1797606000
         }
       ],
       "stats": {
-        "trades": 104,
+        "trades": 105,
         "wins": 39,
-        "losses": 65,
-        "winRate": 37.5,
+        "losses": 66,
+        "winRate": 37.1,
         "avgWinR": 1.954,
-        "avgLossR": -1.048,
-        "expectancyR": 0.078,
-        "profitFactor": 1.12,
-        "totalR": 8.12,
+        "avgLossR": -1.047,
+        "expectancyR": 0.067,
+        "profitFactor": 1.1,
+        "totalR": 7.08,
         "maxDrawdownR": 12.42,
         "longestLosingStreak": 10
       }
@@ -87,7 +82,7 @@
       "slug": "forex-rsi-bollinger-reversion",
       "name": "Forex RSI/Bollinger Reversion",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-21T05:19:39.815Z",
+      "lastRunAt": "2026-12-21T14:56:18.559Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
