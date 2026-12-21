@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-21T14:56:18.559Z",
+  "lastRunAt": "2026-12-21T22:30:58.797Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,15 +17,15 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1797858000,
+      "lastProcessed": 1797886800,
       "pending": null,
       "open": null,
       "ctx": {
-        "lastBreakoutTime": 1797436800
+        "lastBreakoutTime": 1797858000
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1797858000,
+      "lastProcessed": 1797886800,
       "pending": null,
       "open": {
         "side": "sell",
@@ -44,7 +44,7 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1797858000,
+      "lastProcessed": 1797886800,
       "pending": null,
       "open": null,
       "ctx": {
@@ -1631,18 +1631,33 @@
       "exit": 161.46842,
       "exitReason": "sl",
       "r": -1.034
+    },
+    {
+      "id": 106,
+      "symbol": "frxEURUSD",
+      "side": "buy",
+      "tag": "retest-hold-up",
+      "signalTime": 1797861600,
+      "entryTime": 1797865200,
+      "entry": 1.0717,
+      "sl": 1.06991,
+      "tp": 1.07528,
+      "exitTime": 1797868800,
+      "exit": 1.06985,
+      "exitReason": "sl",
+      "r": -1.034
     }
   ],
   "stats": {
-    "trades": 105,
+    "trades": 106,
     "wins": 39,
-    "losses": 66,
-    "winRate": 37.1,
+    "losses": 67,
+    "winRate": 36.8,
     "avgWinR": 1.954,
     "avgLossR": -1.047,
-    "expectancyR": 0.067,
-    "profitFactor": 1.1,
-    "totalR": 7.08,
+    "expectancyR": 0.057,
+    "profitFactor": 1.09,
+    "totalR": 6.05,
     "maxDrawdownR": 12.42,
     "longestLosingStreak": 10
   }
