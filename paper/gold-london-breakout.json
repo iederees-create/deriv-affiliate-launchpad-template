@@ -4,7 +4,7 @@
   "name": "Gold London Breakout",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-20T23:23:33.944Z",
+  "lastRunAt": "2026-12-21T05:19:39.815Z",
   "assumptions": {
     "spread": {
       "frxXAUUSD": 0.35
@@ -15,7 +15,7 @@
   },
   "symbols": {
     "frxXAUUSD": {
-      "lastProcessed": 1797624000,
+      "lastProcessed": 1797825600,
       "pending": null,
       "open": null,
       "ctx": {
