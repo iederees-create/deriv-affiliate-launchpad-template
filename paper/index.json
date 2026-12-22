@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T03:50:33.720Z",
+  "updatedAt": "2026-12-22T11:23:26.129Z",
   "strategies": [
     {
       "slug": "gold-h1-trend",
       "name": "Gold H1 Trend",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-22T03:50:33.720Z",
+      "lastRunAt": "2026-12-22T11:23:26.129Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -28,11 +28,17 @@
       "slug": "gold-london-breakout",
       "name": "Gold London Breakout",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-22T03:50:33.720Z",
+      "lastRunAt": "2026-12-22T11:23:26.129Z",
       "symbols": [
         "frxXAUUSD"
       ],
-      "open": [],
+      "open": [
+        {
+          "symbol": "frxXAUUSD",
+          "side": "sell",
+          "entryTime": 1797933600
+        }
+      ],
       "stats": {
         "trades": 13,
         "wins": 9,
@@ -51,7 +57,7 @@
       "slug": "forex-breakout-retest",
       "name": "Forex Breakout and Retest",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-22T03:50:33.720Z",
+      "lastRunAt": "2026-12-22T11:23:26.129Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
@@ -82,7 +88,7 @@
       "slug": "forex-rsi-bollinger-reversion",
       "name": "Forex RSI/Bollinger Reversion",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-22T03:50:33.720Z",
+      "lastRunAt": "2026-12-22T11:23:26.129Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
