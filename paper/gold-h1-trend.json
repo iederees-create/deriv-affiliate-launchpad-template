@@ -4,7 +4,7 @@
   "name": "Gold H1 Trend",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-23T14:50:34.461Z",
+  "lastRunAt": "2026-12-23T20:35:32.457Z",
   "assumptions": {
     "spread": {
       "frxXAUUSD": 0.35
@@ -15,7 +15,7 @@
   },
   "symbols": {
     "frxXAUUSD": {
-      "lastProcessed": 1798030800,
+      "lastProcessed": 1798052400,
       "pending": null,
       "open": null,
       "ctx": {}

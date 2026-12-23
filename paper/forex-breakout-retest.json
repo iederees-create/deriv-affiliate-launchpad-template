@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-23T14:50:34.461Z",
+  "lastRunAt": "2026-12-23T20:35:32.457Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,15 +17,15 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1798030800,
+      "lastProcessed": 1798052400,
       "pending": null,
       "open": null,
       "ctx": {
-        "lastBreakoutTime": 1797858000
+        "lastBreakoutTime": 1798030800
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1798030800,
+      "lastProcessed": 1798052400,
       "pending": null,
       "open": {
         "side": "sell",
@@ -44,20 +44,9 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1798030800,
+      "lastProcessed": 1798052400,
       "pending": null,
-      "open": {
-        "side": "buy",
-        "signalTime": 1798016400,
-        "entryTime": 1798020000,
-        "entry": 161.794,
-        "sl": 161.66243,
-        "tp": 162.05714,
-        "risk": 0.13157,
-        "timeExitHour": null,
-        "entryDay": 20810,
-        "tag": "retest-hold-up"
-      },
+      "open": null,
       "ctx": {
         "lastBreakoutTime": 1798012800
       }
@@ -1657,18 +1646,48 @@
       "exit": 1.06985,
       "exitReason": "sl",
       "r": -1.034
+    },
+    {
+      "id": 107,
+      "symbol": "frxEURUSD",
+      "side": "sell",
+      "tag": "retest-hold-down",
+      "signalTime": 1798034400,
+      "entryTime": 1798038000,
+      "entry": 1.06637,
+      "sl": 1.06775,
+      "tp": 1.0636,
+      "exitTime": 1798045200,
+      "exit": 1.06781,
+      "exitReason": "sl",
+      "r": -1.043
+    },
+    {
+      "id": 108,
+      "symbol": "frxUSDJPY",
+      "side": "buy",
+      "tag": "retest-hold-up",
+      "signalTime": 1798016400,
+      "entryTime": 1798020000,
+      "entry": 161.794,
+      "sl": 161.66243,
+      "tp": 162.05714,
+      "exitTime": 1798045200,
+      "exit": 161.65443,
+      "exitReason": "sl",
+      "r": -1.061
     }
   ],
   "stats": {
-    "trades": 106,
+    "trades": 108,
     "wins": 39,
-    "losses": 67,
-    "winRate": 36.8,
+    "losses": 69,
+    "winRate": 36.1,
     "avgWinR": 1.954,
     "avgLossR": -1.047,
-    "expectancyR": 0.057,
-    "profitFactor": 1.09,
-    "totalR": 6.05,
+    "expectancyR": 0.037,
+    "profitFactor": 1.05,
+    "totalR": 3.95,
     "maxDrawdownR": 12.42,
     "longestLosingStreak": 10
   }
