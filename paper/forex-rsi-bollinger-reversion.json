@@ -4,7 +4,7 @@
   "name": "Forex RSI/Bollinger Reversion",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-27T23:43:08.721Z",
+  "lastRunAt": "2026-12-28T06:01:54.445Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,41 +17,19 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1798149600,
+      "lastProcessed": 1798434000,
       "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1798120800,
-        "entryTime": 1798124400,
-        "entry": 1.07122,
-        "sl": 1.07258,
-        "tp": 1.06848,
-        "risk": 0.00136,
-        "timeExitHour": null,
-        "entryDay": 20811,
-        "tag": "upper-band-overbought"
-      },
+      "open": null,
       "ctx": {}
     },
     "frxGBPUSD": {
-      "lastProcessed": 1798149600,
+      "lastProcessed": 1798434000,
       "pending": null,
-      "open": {
-        "side": "sell",
-        "signalTime": 1798120800,
-        "entryTime": 1798124400,
-        "entry": 1.28094,
-        "sl": 1.28296,
-        "tp": 1.27684,
-        "risk": 0.00202,
-        "timeExitHour": null,
-        "entryDay": 20811,
-        "tag": "upper-band-overbought"
-      },
+      "open": null,
       "ctx": {}
     },
     "frxUSDJPY": {
-      "lastProcessed": 1798149600,
+      "lastProcessed": 1798434000,
       "pending": null,
       "open": null,
       "ctx": {}
@@ -346,18 +324,48 @@
       "exit": 1.06866,
       "exitReason": "tp",
       "r": 1.497
+    },
+    {
+      "id": 20,
+      "symbol": "frxEURUSD",
+      "side": "sell",
+      "tag": "upper-band-overbought",
+      "signalTime": 1798120800,
+      "entryTime": 1798124400,
+      "entry": 1.07122,
+      "sl": 1.07258,
+      "tp": 1.06848,
+      "exitTime": 1798423200,
+      "exit": 1.06854,
+      "exitReason": "tp",
+      "r": 1.971
+    },
+    {
+      "id": 21,
+      "symbol": "frxGBPUSD",
+      "side": "sell",
+      "tag": "upper-band-overbought",
+      "signalTime": 1798120800,
+      "entryTime": 1798124400,
+      "entry": 1.28094,
+      "sl": 1.28296,
+      "tp": 1.27684,
+      "exitTime": 1798423200,
+      "exit": 1.27692,
+      "exitReason": "tp",
+      "r": 1.99
     }
   ],
   "stats": {
-    "trades": 19,
-    "wins": 4,
+    "trades": 21,
+    "wins": 6,
     "losses": 15,
-    "winRate": 21.1,
-    "avgWinR": 1.831,
+    "winRate": 28.6,
+    "avgWinR": 1.881,
     "avgLossR": -1.037,
-    "expectancyR": -0.433,
-    "profitFactor": 0.47,
-    "totalR": -8.23,
+    "expectancyR": -0.203,
+    "profitFactor": 0.73,
+    "totalR": -4.27,
     "maxDrawdownR": 11.33,
     "longestLosingStreak": 8
   }

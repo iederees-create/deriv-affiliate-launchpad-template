@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T23:43:08.721Z",
+  "updatedAt": "2026-12-28T06:01:54.445Z",
   "strategies": [
     {
       "slug": "gold-h1-trend",
       "name": "Gold H1 Trend",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-27T23:43:08.721Z",
+      "lastRunAt": "2026-12-28T06:01:54.445Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -28,7 +28,7 @@
       "slug": "gold-london-breakout",
       "name": "Gold London Breakout",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-27T23:43:08.721Z",
+      "lastRunAt": "2026-12-28T06:01:54.445Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -51,30 +51,24 @@
       "slug": "forex-breakout-retest",
       "name": "Forex Breakout and Retest",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-27T23:43:08.721Z",
+      "lastRunAt": "2026-12-28T06:01:54.445Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
         "frxUSDJPY"
       ],
-      "open": [
-        {
-          "symbol": "frxGBPUSD",
-          "side": "buy",
-          "entryTime": 1798142400
-        }
-      ],
+      "open": [],
       "stats": {
-        "trades": 109,
-        "wins": 39,
-        "losses": 70,
-        "winRate": 35.8,
+        "trades": 111,
+        "wins": 40,
+        "losses": 71,
+        "winRate": 36,
         "avgWinR": 1.954,
         "avgLossR": -1.047,
-        "expectancyR": 0.027,
-        "profitFactor": 1.04,
-        "totalR": 2.93,
-        "maxDrawdownR": 13.08,
+        "expectancyR": 0.034,
+        "profitFactor": 1.05,
+        "totalR": 3.82,
+        "maxDrawdownR": 14.13,
         "longestLosingStreak": 10
       }
     },
@@ -82,34 +76,23 @@
       "slug": "forex-rsi-bollinger-reversion",
       "name": "Forex RSI/Bollinger Reversion",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-27T23:43:08.721Z",
+      "lastRunAt": "2026-12-28T06:01:54.445Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
         "frxUSDJPY"
       ],
-      "open": [
-        {
-          "symbol": "frxEURUSD",
-          "side": "sell",
-          "entryTime": 1798124400
-        },
-        {
-          "symbol": "frxGBPUSD",
-          "side": "sell",
-          "entryTime": 1798124400
-        }
-      ],
+      "open": [],
       "stats": {
-        "trades": 19,
-        "wins": 4,
+        "trades": 21,
+        "wins": 6,
         "losses": 15,
-        "winRate": 21.1,
-        "avgWinR": 1.831,
+        "winRate": 28.6,
+        "avgWinR": 1.881,
         "avgLossR": -1.037,
-        "expectancyR": -0.433,
-        "profitFactor": 0.47,
-        "totalR": -8.23,
+        "expectancyR": -0.203,
+        "profitFactor": 0.73,
+        "totalR": -4.27,
         "maxDrawdownR": 11.33,
         "longestLosingStreak": 8
       }
