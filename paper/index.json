@@ -1,31 +1,25 @@
 {
-  "updatedAt": "2026-12-29T17:07:52.504Z",
+  "updatedAt": "2026-12-29T23:27:03.928Z",
   "strategies": [
     {
       "slug": "gold-h1-trend",
       "name": "Gold H1 Trend",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-29T17:07:52.504Z",
+      "lastRunAt": "2026-12-29T23:27:03.928Z",
       "symbols": [
         "frxXAUUSD"
       ],
-      "open": [
-        {
-          "symbol": "frxXAUUSD",
-          "side": "sell",
-          "entryTime": 1798441200
-        }
-      ],
+      "open": [],
       "stats": {
-        "trades": 12,
-        "wins": 8,
+        "trades": 13,
+        "wins": 9,
         "losses": 4,
-        "winRate": 66.7,
-        "avgWinR": 2.013,
+        "winRate": 69.2,
+        "avgWinR": 2.011,
         "avgLossR": -1.005,
-        "expectancyR": 1.007,
-        "profitFactor": 4.01,
-        "totalR": 12.08,
+        "expectancyR": 1.083,
+        "profitFactor": 4.5,
+        "totalR": 14.08,
         "maxDrawdownR": 2.01,
         "longestLosingStreak": 2
       }
@@ -34,7 +28,7 @@
       "slug": "gold-london-breakout",
       "name": "Gold London Breakout",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-29T17:07:52.504Z",
+      "lastRunAt": "2026-12-29T23:27:03.928Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -57,13 +51,18 @@
       "slug": "forex-breakout-retest",
       "name": "Forex Breakout and Retest",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-29T17:07:52.504Z",
+      "lastRunAt": "2026-12-29T23:27:03.928Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
         "frxUSDJPY"
       ],
       "open": [
+        {
+          "symbol": "frxEURUSD",
+          "side": "sell",
+          "entryTime": 1798563600
+        },
         {
           "symbol": "frxUSDJPY",
           "side": "buy",
@@ -88,13 +87,19 @@
       "slug": "forex-rsi-bollinger-reversion",
       "name": "Forex RSI/Bollinger Reversion",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-29T17:07:52.504Z",
+      "lastRunAt": "2026-12-29T23:27:03.928Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
         "frxUSDJPY"
       ],
-      "open": [],
+      "open": [
+        {
+          "symbol": "frxEURUSD",
+          "side": "buy",
+          "entryTime": 1798574400
+        }
+      ],
       "stats": {
         "trades": 21,
         "wins": 6,

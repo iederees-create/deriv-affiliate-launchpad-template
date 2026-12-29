@@ -4,7 +4,7 @@
   "name": "Forex RSI/Bollinger Reversion",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-29T17:07:52.504Z",
+  "lastRunAt": "2026-12-29T23:27:03.928Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,19 +17,30 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1798560000,
+      "lastProcessed": 1798581600,
       "pending": null,
-      "open": null,
+      "open": {
+        "side": "buy",
+        "signalTime": 1798570800,
+        "entryTime": 1798574400,
+        "entry": 1.06251,
+        "sl": 1.06074,
+        "tp": 1.06624,
+        "risk": 0.00177,
+        "timeExitHour": null,
+        "entryDay": 20816,
+        "tag": "lower-band-oversold"
+      },
       "ctx": {}
     },
     "frxGBPUSD": {
-      "lastProcessed": 1798560000,
+      "lastProcessed": 1798581600,
       "pending": null,
       "open": null,
       "ctx": {}
     },
     "frxUSDJPY": {
-      "lastProcessed": 1798560000,
+      "lastProcessed": 1798581600,
       "pending": null,
       "open": null,
       "ctx": {}
