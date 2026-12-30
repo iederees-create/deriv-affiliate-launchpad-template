@@ -4,7 +4,7 @@
   "name": "Forex Breakout and Retest",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-30T06:01:03.995Z",
+  "lastRunAt": "2026-12-30T14:04:51.842Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,7 +17,7 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1798606800,
+      "lastProcessed": 1798635600,
       "pending": null,
       "open": {
         "side": "sell",
@@ -36,7 +36,7 @@
       }
     },
     "frxGBPUSD": {
-      "lastProcessed": 1798606800,
+      "lastProcessed": 1798635600,
       "pending": null,
       "open": {
         "side": "sell",
@@ -55,7 +55,7 @@
       }
     },
     "frxUSDJPY": {
-      "lastProcessed": 1798606800,
+      "lastProcessed": 1798635600,
       "pending": null,
       "open": null,
       "ctx": {

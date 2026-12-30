@@ -4,7 +4,7 @@
   "name": "Forex RSI/Bollinger Reversion",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-30T06:01:03.995Z",
+  "lastRunAt": "2026-12-30T14:04:51.842Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
@@ -17,30 +17,19 @@
   },
   "symbols": {
     "frxEURUSD": {
-      "lastProcessed": 1798606800,
+      "lastProcessed": 1798635600,
       "pending": null,
-      "open": {
-        "side": "buy",
-        "signalTime": 1798570800,
-        "entryTime": 1798574400,
-        "entry": 1.06251,
-        "sl": 1.06074,
-        "tp": 1.06624,
-        "risk": 0.00177,
-        "timeExitHour": null,
-        "entryDay": 20816,
-        "tag": "lower-band-oversold"
-      },
+      "open": null,
       "ctx": {}
     },
     "frxGBPUSD": {
-      "lastProcessed": 1798606800,
+      "lastProcessed": 1798635600,
       "pending": null,
       "open": null,
       "ctx": {}
     },
     "frxUSDJPY": {
-      "lastProcessed": 1798606800,
+      "lastProcessed": 1798635600,
       "pending": null,
       "open": {
         "side": "buy",
@@ -376,18 +365,33 @@
       "exit": 1.27692,
       "exitReason": "tp",
       "r": 1.99
+    },
+    {
+      "id": 22,
+      "symbol": "frxEURUSD",
+      "side": "buy",
+      "tag": "lower-band-oversold",
+      "signalTime": 1798570800,
+      "entryTime": 1798574400,
+      "entry": 1.06251,
+      "sl": 1.06074,
+      "tp": 1.06624,
+      "exitTime": 1798617600,
+      "exit": 1.06068,
+      "exitReason": "sl",
+      "r": -1.034
     }
   ],
   "stats": {
-    "trades": 21,
+    "trades": 22,
     "wins": 6,
-    "losses": 15,
-    "winRate": 28.6,
+    "losses": 16,
+    "winRate": 27.3,
     "avgWinR": 1.881,
     "avgLossR": -1.037,
-    "expectancyR": -0.203,
-    "profitFactor": 0.73,
-    "totalR": -4.27,
+    "expectancyR": -0.241,
+    "profitFactor": 0.68,
+    "totalR": -5.3,
     "maxDrawdownR": 11.33,
     "longestLosingStreak": 8
   }
