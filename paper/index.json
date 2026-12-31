@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T01:38:49.639Z",
+  "updatedAt": "2026-12-31T09:17:16.600Z",
   "strategies": [
     {
       "slug": "gold-h1-trend",
       "name": "Gold H1 Trend",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-31T01:38:49.639Z",
+      "lastRunAt": "2026-12-31T09:17:16.600Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -28,7 +28,7 @@
       "slug": "gold-london-breakout",
       "name": "Gold London Breakout",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-31T01:38:49.639Z",
+      "lastRunAt": "2026-12-31T09:17:16.600Z",
       "symbols": [
         "frxXAUUSD"
       ],
@@ -51,34 +51,23 @@
       "slug": "forex-breakout-retest",
       "name": "Forex Breakout and Retest",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-31T01:38:49.639Z",
+      "lastRunAt": "2026-12-31T09:17:16.600Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
         "frxUSDJPY"
       ],
-      "open": [
-        {
-          "symbol": "frxEURUSD",
-          "side": "sell",
-          "entryTime": 1798563600
-        },
-        {
-          "symbol": "frxGBPUSD",
-          "side": "sell",
-          "entryTime": 1798585200
-        }
-      ],
+      "open": [],
       "stats": {
-        "trades": 112,
-        "wins": 40,
+        "trades": 114,
+        "wins": 42,
         "losses": 72,
-        "winRate": 35.7,
-        "avgWinR": 1.954,
+        "winRate": 36.8,
+        "avgWinR": 1.955,
         "avgLossR": -1.047,
-        "expectancyR": 0.025,
-        "profitFactor": 1.04,
-        "totalR": 2.79,
+        "expectancyR": 0.059,
+        "profitFactor": 1.09,
+        "totalR": 6.73,
         "maxDrawdownR": 14.13,
         "longestLosingStreak": 10
       }
@@ -87,7 +76,7 @@
       "slug": "forex-rsi-bollinger-reversion",
       "name": "Forex RSI/Bollinger Reversion",
       "startedAt": "2026-10-13T17:18:40.914Z",
-      "lastRunAt": "2026-12-31T01:38:49.639Z",
+      "lastRunAt": "2026-12-31T09:17:16.600Z",
       "symbols": [
         "frxEURUSD",
         "frxGBPUSD",
