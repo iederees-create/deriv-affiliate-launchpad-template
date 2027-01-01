@@ -4,7 +4,7 @@
   "name": "Forex RSI/Bollinger Reversion",
   "rulesVersion": 1,
   "startedAt": "2026-10-13T17:18:40.914Z",
-  "lastRunAt": "2026-12-31T23:27:09.298Z",
+  "lastRunAt": "2027-01-01T06:36:06.451Z",
   "assumptions": {
     "spread": {
       "frxEURUSD": 0.00012,
